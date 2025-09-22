@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Padel Pro</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Tienda Padel Pro</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero-texto">
+      <h2>Equipamiento de Pádel de Élite</h2>
+      <p>Encuentra palas, pelotas y bolsos de las marcas más reconocidas del mundo.</p>
+      <a href="productos.html" class="btn">Ver Productos</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Tienda Padel Pro. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Script para cambiar el fondo -->
+  <script>
+    const hero = document.getElementById("hero");
+    const fondos = ["img/tapia.jpg", "img/galan.jpg", "img/lebron.jpg", "img/navarro.jpg"];
+    let index = 0;
+
+    function cambiarFondo() {
+      hero.style.background = `url('${fondos[index]}') no-repeat center center/cover`;
+      hero.style.border = "10px solid #000";
+      index = (index + 1) % fondos.length;
+    }
+
+    setInterval(cambiarFondo, 2100);
+    cambiarFondo();
+  </script>
+</body>
+</html>
